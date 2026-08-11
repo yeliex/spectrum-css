@@ -55,7 +55,7 @@
     "lerna": "^3.16.4",
     "loadicons": "^1.0.0",
     "lunr": "^2.3.6",
-    "markdown-it": "^10.0.0",
+    "markdown-it": "^14.2.0",
     "prismjs": "^1.17.1",
     "semver": "^6.3.0",
     "through2": "^3.0.1"
